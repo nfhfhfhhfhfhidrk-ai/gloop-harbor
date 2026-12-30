@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Gloop Harbor</title>
+  <link rel="icon" href="data:,">
+  <style>
+    html,body{margin:0;height:100%;overflow:hidden;background:#14213d;font:14px system-ui,sans-serif;color:#fff}
+    canvas#c{width:100%;height:100%;display:block;touch-action:none}
+    #bar{position:fixed;left:12px;bottom:12px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+    button{font:600 16px system-ui;padding:10px 18px;border:0;border-radius:10px;background:#ffd166;color:#14213d;cursor:pointer}
+    button:disabled{opacity:.5;cursor:default}
+    #help{position:fixed;right:12px;top:12px;background:#0008;padding:10px 14px;border-radius:10px;line-height:1.6;max-width:300px}
+  </style>
+</head>
+<body>
+  <canvas id="c"></canvas>
+  <div id="help"><b>Desktop controls</b><br>Drag: look · WASD: move · Space: jump<br>M: menu · Hold E: draw · F: finish<br>G: grab / drop · Click: swing · T: throw<br>R: save held · X: delete held · Z: undo blob</div>
+  <div id="bar">
+    <button id="vr" disabled>Checking for headset…</button>
+    <button id="menuBtn">Menu</button>
+    <span id="status">Connecting…</span>
+  </div>
+  <script src="gl.js"></script>
+  <script src="ui.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
